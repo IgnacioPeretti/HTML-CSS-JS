@@ -1,3 +1,5 @@
+
+
 const lista = document.getElementById("lista-frutas");
 const log = document.getElementById("log");
 
@@ -7,6 +9,8 @@ const log = document.getElementById("log");
 function escribir(texto) {
     console.log(texto);
     log.innerHTML += "<p>" + texto + "</p>";
+
+}
 
 
 
@@ -50,7 +54,7 @@ function mostrarHermanos() {
 
 
 
-// Enlazamos los botones con las funciones correspondientes
+// Enlazamos los botones con las funciones
 
 document.getElementById("btn-children").addEventListener("click", mostrarHijos);
 document.getElementById("btn-parent").addEventListener("click", mostrarPadre);
